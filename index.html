@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Todo sobre medusas: características, tipos y curiosidades">
+<meta name="keywords" content="medusas, animales marinos, biología">
+<meta name="author" content="Tu Nombre">
+<link rel="icon" href="favicon.ico" type="image/x-icon">
+<title>Todo sobre Medusas</title>
+
+<!-- Tipografía externa -->
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Pacifico&display=swap" rel="stylesheet">
+
+<style>
+/* -------- CSS GLOBAL -------- */
+* { box-sizing: border-box; margin:0; padding:0; }
+body { font-family: 'Roboto', sans-serif; background: linear-gradient(to bottom, #e0f7fa, #ffffff); color: #333; padding:20px; line-height:1.6;}
+h1,h2,h3 { font-family:'Pacifico', cursive; color:#0077b6; text-shadow:1px 1px 2px rgba(0,0,0,0.2);}
+p { margin-bottom: 15px; }
+ul, ol { margin-left:20px; margin-bottom:15px; }
+a { color:#023e8a; text-decoration:none; font-weight:bold; }
+a:hover,a:focus { text-decoration:underline; color:#ff006e; }
+
+/* BEM y contenedores */
+.contenedor { padding:20px; margin-bottom:20px; border:1px solid #0077b6; border-radius:10px; background-color:#f0f8ff; position:relative; transition:0.3s; }
+.contenedor:hover { transform:translateY(-5px); box-shadow:5px 5px 15px rgba(0,0,0,0.3);}
+.contenedor__titulo { font-size:2rem; margin-bottom:10px; }
+.contenedor__parrafo { font-size:16px; }
+
+/* Display */
+.flex { display:flex; gap:20px; flex-wrap:wrap; }
+.grid { display:grid; grid-template-columns: repeat(auto-fit,minmax(150px,1fr)); gap:20px; }
+
+/* Posicionamiento */
+.relative { position:relative; }
+.absolute { position:absolute; top:10px; right:10px; }
+.fixed { position:fixed; bottom:10px; right:10px; background:#0077b6; color:white; padding:10px; border-radius:5px; cursor:pointer; }
+.sticky { position:sticky; top:0; background:#0077b6; color:white; padding:10px; text-align:center; }
+
+/* Formulario */
+form { margin-top:20px; padding:15px; border:2px solid #0077b6; border-radius:10px; width:100%; max-width:400px; background-color: rgba(0,119,182,0.05); box-shadow:3px 3px 15px rgba(0,0,0,0.1);}
+input,textarea,button,select { width:100%; margin:8px 0; padding:8px; border:1px solid #0077b6; border-radius:5px; font-size:14px; }
+button { background-color:#0077b6; color:white; border:none; cursor:pointer; transition:0.3s; }
+button:hover { background-color:#023e8a; }
+
+/* Tablas */
+table { width:100%; border-collapse: collapse; margin-bottom:15px; }
+th, td { border:1px solid #0077b6; padding:8px; text-align:left; }
+
+/* Multimedia */
+audio, video { max-width:100%; margin:10px 0; display:block; }
+
+/* Modal */
+.modal { display:none; position:fixed; top:0; left:0; width:100%; height:100%; background: rgba(0,0,0,0.6); justify-content:center; align-items:center; }
+.modal__contenido { background:#fff; padding:20px; border-radius:10px; max-width:400px; text-align:center; position:relative; }
+.modal__cerrar { position:absolute; top:10px; right:10px; cursor:pointer; font-weight:bold; }
+
+/* Imágenes */
+img { max-width:300px; display:block; margin:15px 0; border:2px solid #0077b6; border-radius:10px; box-shadow:3px 3px 10px rgba(0,0,0,0.2); object-fit:cover; object-position:center; }
+
+/* Scroll y outline */
+.overflow { width:300px; height:100px; overflow:auto; border:1px solid #0077b6; padding:10px; }
+input:focus, textarea:focus, select:focus { outline:3px solid #ff006e; }
+
+/* Pseudoelementos */
+h2::after { content:" ✨"; }
+
+/* Utilidades */
+.centrado { text-align:center; }
+.resaltado { color:#d00000; font-weight:bold; }
+</style>
+</head>
+<body>
+
+<!-- Sticky header -->
+<div class="sticky centrado">Bienvenido a Todo sobre Medusas 🐙</div>
+
+<!-- Introducción -->
+<div class="contenedor">
+<h2 class="contenedor__titulo">Introducción</h2>
+<p class="contenedor__parrafo">Las medusas son animales marinos que existen desde hace más de 500 millones de años. Son invertebrados gelatinosos que viven en océanos de todo el mundo.</p>
+</div>
+
+<!-- Características -->
+<div class="contenedor">
+<h2 class="contenedor__titulo">Características</h2>
+<ul>
+<li>Cuerpo gelatinoso y transparente.</li>
+<li>No tienen cerebro ni corazón.</li>
+<li>Tentáculos con células urticantes llamadas cnidocitos.</li>
+<li>Poseen sistema nervioso simple.</li>
+</ul>
+</div>
+
+<!-- Tipos de medusas -->
+<div class="contenedor flex">
+<div class="card">
+<h3 class="card__titulo">Medusa Luna</h3>
+<p class="card__contenido">Cuerpo redondo y transparente, tentáculos cortos.</p>
+<img src="medusa-luna.jpg" alt="Medusa Luna">
+</div>
+<div class="card">
+<h3 class="card__titulo">Medusa Caja</h3>
+<p class="card__contenido">Venenosa y con forma de cubo, color azul.</p>
+<img src="medusa-caja.jpg" alt="Medusa Caja">
+</div>
+<div class="card">
+<h3 class="card__titulo">Medusa Aguamala</h3>
+<p class="card__contenido">Color rosa con tentáculos largos y urticantes.</p>
+<img src="medusa-aguamala.jpg" alt="Medusa Aguamala">
+</div>
+</div>
+
+<!-- Curiosidades -->
+<div class="contenedor">
+<h2 class="contenedor__titulo">Curiosidades</h2>
+<ol>
+<li>Algunas medusas son bioluminiscentes.</li>
+<li>Algunas pueden regenerar partes de su cuerpo.</li>
+<li>Existen medusas prácticamente inmortales.</li>
+<li>Se reproducen sexual y asexualmente.</li>
+</ol>
+</div>
+
+<!-- Reproducción y ciclo -->
+<div class="contenedor">
+<h2 class="contenedor__titulo">Reproducción y Ciclo de Vida</h2>
+<p>El ciclo de vida de las medusas incluye fase de pólipo y medusa adulta. Algunas especies liberan huevos y esperma al agua, otras se reproducen mediante gemación.</p>
+</div>
+
+<!-- Importancia ecológica -->
+<div class="contenedor">
+<h2 class="contenedor__titulo">Importancia Ecológica</h2>
+<p>Las medusas son alimento de tortugas marinas y peces. También regulan la población de plancton y ayudan al equilibrio del ecosistema marino.</p>
+</div>
+
+<!-- Peligros y precauciones -->
+<div class="contenedor">
+<h2 class="contenedor__titulo">Peligros y Precauciones</h2>
+<p>Algunas medusas, como la medusa caja, son extremadamente venenosas. Evita el contacto directo y respeta las señales de advertencia en playas.</p>
+</div>
+
+<!-- Multimedia -->
+<div class="contenedor">
+<h2 class="contenedor__titulo">Multimedia</h2>
+<audio controls>
+<source src="medusa.mp3" type="audio/mpeg">
+Tu navegador no soporta audio.
+</audio>
+<video controls>
+<source src="medusa.mp4" type="video/mp4">
+Tu navegador no soporta video.
+</video>
+<img src="medusa-flotando.jpg" loading="lazy" alt="Medusa flotando">
+</div>
+
+<!-- Tabla resumen -->
+<div class="contenedor">
+<h2 class="contenedor__titulo">Tabla de Especies</h2>
+<table>
+<tr><th>Especie</th><th>Color</th><th>Tamaño</th></tr>
+<tr><td>Medusa Luna</td><td>Transparente</td><td>30 cm</td></tr>
+<tr><td>Medusa Caja</td><td>Azul</td><td>20 cm</td></tr>
+<tr><td>Medusa Aguamala</td><td>Rosa</td><td>25 cm</td></tr>
+</table>
+</div>
+
+<!-- Formulario -->
+<div class="contenedor">
+<h2 class="contenedor__titulo">Formulario de Contacto</h2>
+<form action="#" method="post">
+<label for="nombre">Nombre:</label>
+<input type="text" id="nombre" name="nombre" required>
+<label for="email">Correo electrónico:</label>
+<input type="email" id="email" name="email" required>
+<label for="mensaje">Mensaje:</label>
+<textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+<label for="especie">Especie favorita:</label>
+<select id="especie" name="especie">
+<option value="luna">Medusa Luna</option>
+<option value="caja">Medusa Caja</option>
+<option value="aguamala">Medusa Aguamala</option>
+</select>
+<fieldset>
+<legend>Preferencias de contacto</legend>
+<label><input type="checkbox" name="contacto" value="email"> Email</label>
+<label><input type="checkbox" name="contacto" value="telefono"> Teléfono</label>
+</fieldset>
+<button type="submit">Enviar</button>
+</form>
+</div>
+
+<!-- Modal ejemplo -->
+<div class="modal" id="modal">
+<div class="modal__contenido">
+<span class="modal__cerrar" id="cerrarModal">&times;</span>
+<h3>Modal de Información</h3>
+<p>Este es un ejemplo de modal usando CSS intermedio y posicionamiento.</p>
+</div>
+</div>
+<button class="fixed" id="abrirModal">Abrir Modal</button>
+
+<script>
+// Modal JS
+const modal = document.getElementById("modal");
+const abrirModal = document.getElementById("abrirModal");
+const cerrarModal = document.getElementById("cerrarModal");
+abrirModal.onclick = () => { modal.style.display = "flex"; }
+cerrarModal.onclick = () => { modal.style.display = "none"; }
+window.onclick = (e) => { if(e.target==modal) modal.style.display="none"; }
+</script>
+
+</body>
+</html>
+
+
+
+
+<!-- Multimedia -->
+<div class="contenedor">
+  <h2 class="contenedor__titulo">Multimedia</h2>
+  <p>Aquí puedes ver algunas imágenes de medusas en su hábitat natural:</p>
+  <img src="https://www.dresseldivers.com/wp-content/uploads/Facts-About-Jellyfish-datos-sobre-las-medusas-image-of-jellyfish-2.jpg" loading="lazy">
+  <img src="https://media.istockphoto.com/id/862239824/es/foto/medusa-del-pac%C3%ADfico-chrysaora-melanaster-medusas-vibrante-color-de-rosa-sobre-un-fondo-azul.jpg?s=612x612&w=0&k=20&c=SLP4M8VDQzA72vjNTZpq5CF_Lt4p9Adkd5zu3cC8pK8=" loading="lazy">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBxL201gFQ-xiHDWL-8V_h1dJU6XYfFdSNZA&s" loading="lazy">
+</div>
